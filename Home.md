@@ -55,6 +55,8 @@ Welcome to the javaDesignMode wiki!
 
 **迭代器模式**：一种遍历访问聚合对象中各个元素的方法，不暴露该对象的内部结构。
 
+
+
 ### 第一章：单例
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F
