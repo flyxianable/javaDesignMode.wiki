@@ -68,3 +68,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E
 第三章：建造者模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%BB%BA%E9%80%A0%E8%80%85%E6%A8%A1%E5%BC%8F
+
+第四章：原型模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F
