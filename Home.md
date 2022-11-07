@@ -60,3 +60,7 @@ Welcome to the javaDesignMode wiki!
 ### 第一章：单例
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F
+
+### 第二章：工厂模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F
