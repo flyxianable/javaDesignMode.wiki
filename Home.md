@@ -76,3 +76,8 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E
 ### 第五章：适配器模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F
+
+第六章：组合模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F
+
