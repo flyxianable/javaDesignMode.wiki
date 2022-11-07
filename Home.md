@@ -64,3 +64,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E
 ### 第二章：工厂模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F
+
+第三章：建造者模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E5%BB%BA%E9%80%A0%E8%80%85%E6%A8%A1%E5%BC%8F
