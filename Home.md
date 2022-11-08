@@ -56,32 +56,37 @@ Welcome to the javaDesignMode wiki!
 **迭代器模式**：一种遍历访问聚合对象中各个元素的方法，不暴露该对象的内部结构。
 
 
+## 一、创建型设计模式
 
-### 第一章：单例
+
+### 第1章：单例
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F
 
-### 第二章：工厂模式
+### 第2章：工厂模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F
 
-### 第三章：建造者模式
+### 第3章：建造者模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%BB%BA%E9%80%A0%E8%80%85%E6%A8%A1%E5%BC%8F
 
-### 第四章：原型模式
+### 第4章：原型模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F
 
-### 第五章：适配器模式
+
+## 二、结构型型设计模式
+
+### 第1章：适配器模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F
 
-### 第六章：组合模式
+### 第2章：组合模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F
 
-### 第七章：装饰器模式
+### 第3章：装饰器模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F
 
