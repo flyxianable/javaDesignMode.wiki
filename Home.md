@@ -94,3 +94,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F
 
+### 第5章：代理模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F
+
