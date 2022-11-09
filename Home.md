@@ -88,7 +88,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E
 
 ### 第3章：装饰器模式
 
-https://github.com/flyxianable/javaDesignMode/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F
+https://github.com/flyxianable/javaDesignMode/wiki/%E8%A3%85%E9%A5%B0%E5%99%A8%E6%A8%A1%E5%BC%8F
 
 ### 第4章：外观模式
 
