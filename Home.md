@@ -76,7 +76,9 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E5%BB%BA%E9%80%A0%E8%80%85%E
 https://github.com/flyxianable/javaDesignMode/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E5%BC%8F
 
 
+
 ## 二、结构型型设计模式
+
 
 ### 第1章：适配器模式
 
