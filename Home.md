@@ -103,11 +103,12 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E
 
 ## 三、行为型设计模式
 
+
 ### 1、观察者模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E8%A7%82%E5%AF%9F%E8%80%85%E6%A8%A1%E5%BC%8F
 
+### 2、迭代器模式
 
-
-
+https://github.com/flyxianable/javaDesignMode/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F
 
