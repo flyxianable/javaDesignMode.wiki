@@ -112,3 +112,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E8%A7%82%E5%AF%9F%E8%80%85%E
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F
 
+### 3、责任链
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E8%B4%A3%E4%BB%BB%E9%93%BE
+
