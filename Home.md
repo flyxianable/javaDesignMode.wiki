@@ -77,7 +77,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E5%8E%9F%E5%9E%8B%E6%A8%A1%E
 
 
 
-## 二、结构型型设计模式
+## 二、结构型设计模式
 
 
 ### 第1章：适配器模式
@@ -99,4 +99,13 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E
 ### 第5章：代理模式
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F
+
+
+## 三、行为型设计模式
+
+1、观察者模式
+
+
+
+
 
