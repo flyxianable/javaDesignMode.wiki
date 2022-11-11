@@ -120,3 +120,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E8%B4%A3%E4%BB%BB%E9%93%BE%E
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E6%A8%A1%E6%9D%BF%E6%A8%A1%E5%BC%8F
 
+### 5、中介者模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E4%B8%AD%E4%BB%8B%E8%80%85%E6%A8%A1%E5%BC%8F
+
