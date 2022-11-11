@@ -132,3 +132,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F
 
+### 8、命令模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E5%91%BD%E4%BB%A4%E6%A8%A1%E5%BC%8F
+
