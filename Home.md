@@ -128,3 +128,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E4%B8%AD%E4%BB%8B%E8%80%85%E
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F
 
+### 7、策略模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F
+
