@@ -114,7 +114,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E
 
 ### 3、责任链模式
 
-https://github.com/flyxianable/javaDesignMode/wiki/%E8%B4%A3%E4%BB%BB%E9%93%BE
+https://github.com/flyxianable/javaDesignMode/wiki/%E8%B4%A3%E4%BB%BB%E9%93%BE%E6%A8%A1%E5%BC%8F
 
 ### 4、模板模式
 
