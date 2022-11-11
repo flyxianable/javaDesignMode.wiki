@@ -124,3 +124,7 @@ https://github.com/flyxianable/javaDesignMode/wiki/%E6%A8%A1%E6%9D%BF%E6%A8%A1%E
 
 https://github.com/flyxianable/javaDesignMode/wiki/%E4%B8%AD%E4%BB%8B%E8%80%85%E6%A8%A1%E5%BC%8F
 
+6、状态模式
+
+https://github.com/flyxianable/javaDesignMode/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F
+
